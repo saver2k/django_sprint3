@@ -1,0 +1,38 @@
+/* Минимальный набор стилей (псевдо-bootstrap) для учебного проекта.
+   Нужен, чтобы шаблоны с классами Bootstrap выглядели нормально локально. */
+:root{--primary:#0d6efd;--muted:#6c757d;--bg:#f8f9fa;--text:#212529;--border:#dee2e6;}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,"Noto Sans","Liberation Sans",sans-serif;color:var(--text);background:var(--bg);line-height:1.5}
+a{color:var(--primary);text-decoration:underline}
+a:hover{text-decoration:none}
+
+/* Layout */
+.container{max-width:960px;margin:0 auto;padding:0 16px}
+.py-5{padding-top:3rem;padding-bottom:3rem}
+.mb-5{margin-bottom:3rem}
+.mb-2{margin-bottom:.5rem}
+
+/* Navbar */
+.navbar{display:flex;align-items:center;min-height:56px;border-bottom:1px solid var(--border);background:lightskyblue}
+.navbar .container{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.navbar-brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--text);text-decoration:none}
+.navbar-brand:hover{opacity:.85}
+
+/* Nav pills */
+.nav{display:flex;list-style:none;margin:0;padding:0;gap:8px;align-items:center}
+.nav-item{margin:0}
+.nav-link{display:inline-block;padding:.4rem .75rem;border-radius:.375rem;text-decoration:none;color:var(--text)}
+.nav-link:hover{background:rgba(0,0,0,.06)}
+.nav-link.active{background:var(--primary);color:#fff}
+
+/* Cards */
+.card{background:#fff;border:1px solid var(--border);border-radius:.5rem;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.card-body{padding:1rem 1.25rem}
+.card-title{margin:0 0 .25rem;font-size:1.25rem}
+.card-subtitle{margin:0 0 .75rem;color:var(--muted)}
+.text-muted{color:var(--muted)!important}
+.card-text{margin:.75rem 0}
+.card-link{font-weight:600}
+
+/* Footer */
+footer{border-top:1px solid var(--border);padding:1.25rem 0;color:var(--muted)}
